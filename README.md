@@ -18,6 +18,11 @@ https://github.com/adiilansarii/Needit
 - Responsive and intuitive user interface  
 
 ---
+<img width="1920" height="931" alt="Screenshot 2025-12-20 175154" src="https://github.com/user-attachments/assets/41c601f4-0725-4726-9842-a785a130a32c" />
+<img width="1920" height="1028" alt="Screenshot 2025-12-20 175125" src="https://github.com/user-attachments/assets/a9c48308-f09c-4f4f-a2d0-2ed64015045f" />
+<img width="1920" height="932" alt="Screenshot 2025-12-20 175255" src="https://github.com/user-attachments/assets/798fb5d2-31fd-4236-ad67-b344e6e50e67" />
+<img width="1920" height="927" alt="Screenshot 2025-12-20 175237" src="https://github.com/user-attachments/assets/93b52188-9821-475f-baea-6aee25d2c04a" />
+<img width="1920" height="925" alt="Screenshot 2025-12-20 175213" src="https://github.com/user-attachments/assets/9ddb0bb0-2888-4162-81a3-c371f5da66ce" />
 
 ## 🖼️ Screenshots
 
