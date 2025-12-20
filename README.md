@@ -29,7 +29,7 @@ https://github.com/adiilansarii/Needit
 
 ### Home Page
 <!-- Add Home Page screenshot here -->
-<img width="192" height="93.1" alt="Screenshot 2025-12-20 175154" src="https://github.com/user-attachments/assets/41c601f4-0725-4726-9842-a785a130a32c" />
+<img width="1920/6" height="931/6" alt="Screenshot 2025-12-20 175154" src="https://github.com/user-attachments/assets/41c601f4-0725-4726-9842-a785a130a32c" />
 
 ### Interview Experience Feed
 <!-- Add Interview Feed screenshot here -->
