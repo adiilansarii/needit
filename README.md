@@ -66,9 +66,7 @@ https://needit-interview.vercel.app/
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React.js  
-- Tailwind CSS / Bootstrap  
-
+- React.js    
 ### Backend
 - Node.js  
 - Express.js  
