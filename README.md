@@ -24,8 +24,6 @@ https://needit-interview.vercel.app/
 
 ## 🖼️ Screenshots
 
-> 📌 Create a folder named `screenshots/` in the project root and add images as shown below.
-
 ### Home Page
 <!-- Add Home Page screenshot here -->
 <img width="1920" height="931" alt="Screenshot 2025-12-20 175154" src="https://github.com/user-attachments/assets/41c601f4-0725-4726-9842-a785a130a32c" />
