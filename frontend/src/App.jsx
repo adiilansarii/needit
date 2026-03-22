@@ -61,8 +61,8 @@ function App() {
         closeOnClick
         pauseOnHover
         style={{
-          minWidth: "40vw",      // 50% of screen width
-          maxWidth: "80vw",     // limit max widt
+          minWidth: "40vw",
+          maxWidth: "80vw",    
         }}
       />
 
