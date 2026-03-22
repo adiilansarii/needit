@@ -78,8 +78,4 @@ https://needit-interview.vercel.app/
 - Vercel (Frontend)  
 
 ---
-
-### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/adiilansarii/Needit.git
-cd Needit
+Developed by Adil Ansari
